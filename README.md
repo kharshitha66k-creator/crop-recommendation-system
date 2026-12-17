@@ -25,3 +25,7 @@ Recommended crop name
 
 ## Model
 Random Forest Classifier is used to predict the suitable crop.
+## Sample Output
+output:
+Recommended Crop: rice
+Accuracy: 0.993
